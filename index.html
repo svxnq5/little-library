@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="A little library of curious reads."><title>Little Library — Collect Curious Things</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="nav"><a class="logo" href="/">little<span>library</span> ✿</a><a class="about" href="#about">A quiet corner of the internet</a></header>
+<main class="wrap"><section class="hero"><p class="eyebrow">READ A LITTLE • LEARN A LITTLE</p><h1>Collect curious things.</h1><p>Short reads for curious minds. Find a new idea, follow a question, or simply wander.</p>
+<div class="search"><span>⌕</span><input id="search" type="search" placeholder="Search articles, topics, ideas…" aria-label="Search articles"></div></section>
+<section class="filters"><div><p class="eyebrow">THE COLLECTION</p><h2>Explore the library</h2></div><div id="categories" class="chips"></div></section>
+<section id="grid" class="grid" aria-live="polite"><p class="empty">Gathering your reads…</p></section>
+<section id="reader" class="reader hidden"><button id="back" class="back">← Back to collection</button><article><p id="article-category" class="eyebrow"></p><h2 id="article-title"></h2><p id="article-meta" class="meta"></p><p id="article-excerpt" class="lead"></p><div id="article-content" class="body-copy"></div></article></section>
+<section class="suggest"><div><p class="eyebrow">HAVE A THOUGHT?</p><h2>Add to the collection.</h2><p>Share a short article or a useful idea with fellow curious minds.</p></div>
+<form id="add-form"><input name="title" placeholder="Article title" maxlength="100" required><select name="category"><option>Learning</option><option>Nature</option><option>Science</option><option>Lifestyle</option></select><input name="excerpt" placeholder="A one-sentence introduction" maxlength="220" required><textarea name="content" placeholder="Write your article…" required></textarea><button class="primary">Publish article ↗</button><p id="form-message" role="status"></p></form></section>
+<footer id="about">Made with curiosity and a little lavender. <span>♡</span></footer></main><script src="app.js"></script></body></html>
